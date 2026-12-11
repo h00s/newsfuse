@@ -38,6 +38,8 @@ func (s *ScrapersService) Setup() error {
 		9:  sites.NewBughr(),
 		10: sites.NewTelegram(),
 		11: sites.NewHCL(),
+		12: sites.NewFreedomHrCroatia(),
+		13: sites.NewFreedomHrWorld(),
 	}
 
 	enabled, err := s.Config.AppBool("scrapers_enabled", true)

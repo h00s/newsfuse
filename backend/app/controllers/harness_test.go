@@ -16,8 +16,9 @@ import (
 
 // Topics and sources are seeded by the migrations and never change, so tests read them by id.
 const (
-	topicBBZ  = 1 // sources 1 klikni.hr, 2 MojPortal.hr, 3 Radio Daruvar
-	topicTech = 4 // sources 8 Hacker News, 9 Bug, 11 HCL
+	topicBBZ   = 1 // sources 1 klikni.hr, 2 MojPortal.hr, 3 Radio Daruvar
+	topicWorld = 3 // sources 6 Index.hr, 7 N1Info.hr, 13 Freedom.hr
+	topicTech  = 4 // sources 8 Hacker News, 9 Bug, 11 HCL
 
 	sourceKlikni     = 1
 	sourceHackerNews = 8

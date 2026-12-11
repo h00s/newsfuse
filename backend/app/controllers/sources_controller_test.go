@@ -9,12 +9,16 @@ import (
 func TestSourcesIndexListsEverySource(t *testing.T) {
 	sources := get[[]sourceJSON](t, "/api/v1/sources", http.StatusOK)
 
-	if len(sources) != 11 {
-		t.Fatalf("got %d sources, want 11", len(sources))
+	if len(sources) != 13 {
+		t.Fatalf("got %d sources, want 13", len(sources))
 	}
 	hcl := sourceJSON{ID: sourceHCL, Name: "HCL", TopicID: topicTech, IsScrapable: true}
 	if sources[10] != hcl {
-		t.Errorf("last source = %+v, want %+v", sources[10], hcl)
+		t.Errorf("source 11 = %+v, want %+v", sources[10], hcl)
+	}
+	freedomWorld := sourceJSON{ID: 13, Name: "Freedom.hr", TopicID: topicWorld, IsScrapable: true}
+	if sources[12] != freedomWorld {
+		t.Errorf("last source = %+v, want %+v", sources[12], freedomWorld)
 	}
 }
 
